@@ -11,6 +11,12 @@ Test:
 1. start a default population and take a memory heap snapshot. Size is 19.2 MB in Chrome, on a MacBook Pro.
 2. add 99 orcs and take another memory heap snapshot: Size is now 60.2 MB, three times larger.
 
+Result:
+
+- The non performant code (develop branch) jumps from 19.2MB to 60.2MB (3 times larger) when adding 99 orcs.
+- The performant code on production (gh-pages branch) remains around 12MB when adding 99 orcs, i.e. there is no noticeable impact when scaling the number of mobs added to the game.
+
+
 ## Memory heap profiling
 
 To better understand heap snapshots, read https://developer.chrome.com/devtools/docs/memory-analysis-101
