@@ -11,8 +11,11 @@ Test:
 1. start a default population and take a memory heap snapshot. Size is 19.2 MB in Chrome, on a MacBook Pro.
 2. add 99 orcs and take another memory heap snapshot: Size is now 60.2 MB!
 
+## Memory heap profiling
 
 To better understand heap snapshots, read https://developer.chrome.com/devtools/docs/memory-analysis-101
+
+Go further with the analysis with https://developer.chrome.com/devtools/docs/heap-profiling
 
 ### CodeSchool course on front-end performance analysis
 
