@@ -68,6 +68,6 @@ new webpack.optimize.UglifyJsPlugin()
 
 ## UI memory usage
 
-The scrollable log is using 1.7 MB of memory, which is a lot more than any of the other UI elements in the interface. See screenshot below.
+The scrollable log is using 1.7 MB of memory, which is a lot more than any of the other UI elements in the interface. See [screenshot](https://raw.githubusercontent.com/wiki/ebabel-eu/population-life-cycles/assets/log-ui-uses-memory.png) below.
 
 ![log ui uses too much memory](https://raw.githubusercontent.com/wiki/ebabel-eu/population-life-cycles/assets/log-ui-uses-memory.png)
