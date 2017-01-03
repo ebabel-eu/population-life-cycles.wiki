@@ -1,3 +1,7 @@
+# Method to follow
+
+When changing anything, run at least one test before and after the change. Keep each change as small as possible and make a note the impact on performance.
+
 # Memory profiling
 
 One possible lead to a cause of lag: in Profiles tab, see heap snapshots. Too much memory is being used by the game.
@@ -10,7 +14,11 @@ Test:
 
 To better understand heap snapshots, read https://developer.chrome.com/devtools/docs/memory-analysis-101
 
+## CodeSchool course on front-end performance analysis
+
 CodeSchool has a course on performance analysis using chrome profiling: https://www.codeschool.com/courses/discover-devtools
+
+# Code that may cause performance issues (to be confirmed)
 
 Possible issues that damage the performance:
 
@@ -18,12 +26,12 @@ Possible issues that damage the performance:
 - each mob has a world object (large too)
 - mob.destination doesn't need a whole tile object, only a copy of some properties
 
+# React.js optimization
+
 React.js optimization:
 https://facebook.github.io/react/docs/optimizing-performance.html
 
 Suggested improvements for React
-
-Note: when changing anything, run at least one test before and after the change. Keep each change as small as possible and make a note the impact on performance.
 
 In certain situations, like when the state has no mobs alive, it would be safe to override the app.jsx with 
 
