@@ -1,0 +1,51 @@
+One possible lead to a cause of lag: in Profiles tab, see heap snapshots. Too much memory is being used by the game.
+
+Test: 
+1. start a default population and take a memory heap snapshot. Size is 19.2 MB in Chrome, on a MacBook Pro.
+2. add 99 orcs and take another memory heap snapshot: Size is now 60.2 MB!
+
+To better understand heap snapshots, read https://developer.chrome.com/devtools/docs/memory-analysis-101
+
+CodeSchool has a course on performance analysis using chrome profiling: https://www.codeschool.com/courses/discover-devtools
+
+Possible issues that damage the performance:
+
+- world has a window object that is very large (whole native window object)
+- each mob has a world object (large too)
+- mob.destination doesn't need a whole tile object, only a copy of some properties
+
+React.js optimization:
+https://facebook.github.io/react/docs/optimizing-performance.html
+
+Suggested improvements for React
+
+Note: when changing anything, run at least one test before and after the change. Keep each change as small as possible and make a note the impact on performance.
+
+In certain situations, like when the state has no mobs alive, it would be safe to override the app.jsx with 
+
+shouldComponentUpdate(nextProps, nextState) {
+  if (this.state.mobs.length !== nextState.mobs.length) {
+    return true;
+  }
+
+  if (this.state.mobs.length > 0) {
+    return true;
+  }
+
+  if (nextState.mobs.length > 0) {
+    return true;
+  }
+
+  return false;
+}
+
+
+Make it possible to use a Production build for testing instead of always using the Development build:
+
+new webpack.DefinePlugin({
+  'process.env': {
+    NODE_ENV: JSON.stringify('production')
+  }
+}),
+new webpack.optimize.UglifyJsPlugin()
+
