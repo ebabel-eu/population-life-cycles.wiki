@@ -9,7 +9,7 @@ One possible lead to a cause of lag: in Profiles tab, see heap snapshots. Too mu
 Test:
 
 1. start a default population and take a memory heap snapshot. Size is 19.2 MB in Chrome, on a MacBook Pro.
-2. add 99 orcs and take another memory heap snapshot: Size is now 60.2 MB!
+2. add 99 orcs and take another memory heap snapshot: Size is now 60.2 MB, three times larger.
 
 ## Memory heap profiling
 
