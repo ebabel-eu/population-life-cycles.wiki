@@ -29,6 +29,10 @@ To better understand heap snapshots, read https://developer.chrome.com/devtools/
 
 Go further with the analysis with https://developer.chrome.com/devtools/docs/heap-profiling
 
+## Chrome DevTools documentation
+
+The latest Chrome DevTools documentation is at https://developers.google.com/web/tools/chrome-devtools/
+
 ### CodeSchool course on front-end performance analysis
 
 CodeSchool has a course on performance analysis using chrome profiling: https://www.codeschool.com/courses/discover-devtools
