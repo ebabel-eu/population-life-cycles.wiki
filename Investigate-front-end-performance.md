@@ -91,9 +91,9 @@ The scrollable log is using 1.7 MB of memory, which is a lot more than any of th
 
 Despite the production code being performant, it can be further optimized because it lists detached DOM tree elements.
 
-These elements gives clues that a [memory leak is happening](https://developer.chrome.com/devtools/docs/heap-profiling#views_dom). See screenshot of production (performant) below.
+These elements gives clues that a [DOM leak is happening](https://developer.chrome.com/devtools/docs/heap-profiling#views_dom). See screenshot of production (performant) below.
 
-![memory leak pointed at by detached DOM tree](https://raw.githubusercontent.com/wiki/ebabel-eu/population-life-cycles/assets/detached-dom-tree.png)
+![leak pointed at by detached DOM tree](https://raw.githubusercontent.com/wiki/ebabel-eu/population-life-cycles/assets/detached-dom-tree.png)
 
 ## Final note: beyond client side rendering performance
 
