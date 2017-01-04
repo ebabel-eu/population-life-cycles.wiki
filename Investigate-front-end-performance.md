@@ -22,7 +22,6 @@ Result:
 
 The performant code can handle a population of 500 orcs smoothly. The memory snapshot size goes from 12MB to 13MB and stays at 13MB, so it's stable. This is a very small increase in size compare to the non-performant code.
 
-
 ## Memory heap profiling
 
 To better understand heap snapshots, read https://developer.chrome.com/devtools/docs/memory-analysis-101
@@ -33,7 +32,7 @@ Go further with the analysis with https://developer.chrome.com/devtools/docs/hea
 
 The latest Chrome DevTools documentation is at https://developers.google.com/web/tools/chrome-devtools/
 
-### CodeSchool course on front-end performance analysis
+## CodeSchool course on front-end performance analysis
 
 CodeSchool has a course on performance analysis using chrome profiling: https://www.codeschool.com/courses/discover-devtools
 
