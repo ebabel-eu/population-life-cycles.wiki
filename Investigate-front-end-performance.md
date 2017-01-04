@@ -2,6 +2,12 @@
 
 When changing anything, run at least one test before and after the change. Keep each change as small as possible and make a note the impact on performance.
 
+## Latest findings
+
+The performance degrades over time, as the game runs. It starts with a decent framerate of 20fps but falls to about 15fps once most of the mobs are dead.
+
+![performance degrades](https://raw.githubusercontent.com/wiki/ebabel-eu/population-life-cycles/assets/framerate-degrades-over-time.png)
+
 ## Memory profiling
 
 One possible lead to a cause of lag: in Profiles tab, see heap snapshots. Too much memory is being used by the game.
