@@ -87,6 +87,14 @@ The scrollable log is using 1.7 MB of memory, which is a lot more than any of th
 
 ![log ui uses too much memory](https://raw.githubusercontent.com/wiki/ebabel-eu/population-life-cycles/assets/log-ui-uses-memory.png)
 
+## Detached DOM tree
+
+Despite the production code being performant, it can be further optimized because it lists detached DOM tree elements.
+
+These elements gives clues that a [memory leak is happening](https://developer.chrome.com/devtools/docs/heap-profiling#views_dom). See screenshot of production (performant) below.
+
+![memory leak pointed at by detached DOM tree](https://raw.githubusercontent.com/wiki/ebabel-eu/population-life-cycles/assets/detached-dom-tree.png)
+
 ## Final note: beyond client side rendering performance
 
 Although this investigation is focused on client-side rendering, other optimization with the network and file format should be kept on the backburner and not entirely forgotten. See https://www.voorhoede.nl/en/blog/why-our-website-is-faster-than-yours/
