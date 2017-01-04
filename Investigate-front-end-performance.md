@@ -6,6 +6,8 @@ When changing anything, run at least one test before and after the change. Keep 
 
 One possible lead to a cause of lag: in Profiles tab, see heap snapshots. Too much memory is being used by the game.
 
+### 99 Orcs
+
 Test:
 
 1. start a default population and take a memory heap snapshot. Size is 19.2 MB in Chrome, on a MacBook Pro.
@@ -15,6 +17,10 @@ Result:
 
 - The non performant code (develop branch) jumps from 19.2MB to 60.2MB (3 times larger) when adding 99 orcs.
 - The performant code on production (gh-pages branch) remains around 12MB when adding 99 orcs, i.e. there is no noticeable impact when scaling the number of mobs added to the game.
+
+### 500 Orcs
+
+The performant code can handle a population of 500 orcs smoothly. The memory snapshot size goes from 12MB to 13MB and stays at 13MB, so it's stable. This is a very small increase in size compare to the non-performant code.
 
 
 ## Memory heap profiling
