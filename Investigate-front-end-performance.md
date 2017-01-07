@@ -104,6 +104,10 @@ These elements gives clues that a [DOM leak is happening](https://developer.chro
 
 ![leak pointed at by detached DOM tree](https://raw.githubusercontent.com/wiki/ebabel-eu/population-life-cycles/assets/detached-dom-tree.png)
 
+## Canvas optimization
+
+https://www.html5rocks.com/en/tutorials/canvas/performance/
+
 ## Final note: beyond client side rendering performance
 
 Although this investigation is focused on client-side rendering, other optimization with the network and file format should be kept on the backburner and not entirely forgotten. See https://www.voorhoede.nl/en/blog/why-our-website-is-faster-than-yours/
